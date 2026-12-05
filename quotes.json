@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:42:32.357Z",
+  "updatedAt": "2026-12-05T13:58:49.554Z",
   "counts": {
     "nouwen": 8,
     "raiati": 8
@@ -7,9 +7,9 @@
   "quotes": [
     {
       "src": "nouwen",
-      "title": "You Belong to God",
-      "body": "The love of God that touches us and informs us is a love that we can trust is there. No one can take it away from us. All the great saints talk about it. All people who have suffered talk about it. It is the place that is home. The place of God. The place where you are safe. The place where the world has no power over you. Jesus says, “You do not belong to the world. You belong to God. To me. To the Father. To the Spirit. You are called to live in the world without being of it.”",
-      "date": "December 3, 2026"
+      "title": "Eternal Blessing",
+      "body": "The blessings that we give to each other are expressions of the blessing that rests on us from all eternity. It is the deepest affirmation of our true self. It is not enough to be chosen. We also need an ongoing blessing that allows us to hear in an ever-new way that we belong to a loving God who will never leave us alone, but will remind us always that we are guided by love on every step of our lives.",
+      "date": "December 5, 2026"
     },
     {
       "src": "raiati",
@@ -19,9 +19,9 @@
     },
     {
       "src": "nouwen",
-      "title": "A Heart that Gives",
-      "body": "Do you know the incarnate God? In our world of loneliness and despair, there is an enormous need for men and women who know the heart of God, a heart that forgives, that cares, that reaches out and wants to heal. In that heart there is no suspicion, no vindictiveness, no resentment, and not a tinge of hatred. It is a heart that wants only to give love and receive love in response. It is a heart that suffers immensely because it sees the magnitude of human pain and the great resistance to trusting the heart of God who wants to offer consolation and hope.",
-      "date": "December 2, 2026"
+      "title": "Making Sense of our Story",
+      "body": "A faith community reminds us continuously of what really is happening in the world and in our lives. The church liturgy and lectionary – commonly used prayers, rituals, scripture passages, and a calendar that follows Christ’s life throughout the year – unfold for us, for example, the fullness of the Christ-event. Christ is coming, Christ is being born, Christ manifests himself to the world, Christ is suffering, Christ is dying, Christ is being raised up, Christ is ascending into heaven, Christ is sending the Spirit. These events are not simply events that took place long ago and which are remembered with a certain melancholy, but they are events that take place in the day-to-day life of the Christian community. In and through the life of Christ, remembered in community and worship, God makes his active presence known to us. That is what Advent, Christmas, Epiphany, Lent, Easter, Ascension, and Pentecost are all about. The Church calls our attention to the divine events that underlie all of history and which allow us to make sense out of our own story.",
+      "date": "December 4, 2026"
     },
     {
       "src": "raiati",
@@ -31,14 +31,38 @@
     },
     {
       "src": "nouwen",
+      "title": "You Belong to God",
+      "body": "The love of God that touches us and informs us is a love that we can trust is there. No one can take it away from us. All the great saints talk about it. All people who have suffered talk about it. It is the place that is home. The place of God. The place where you are safe. The place where the world has no power over you. Jesus says, “You do not belong to the world. You belong to God. To me. To the Father. To the Spirit. You are called to live in the world without being of it.”",
+      "date": "December 3, 2026"
+    },
+    {
+      "src": "raiati",
+      "title": "[اللبّ والقشور",
+      "body": "إنجيل اليوم يُحدّثنا عن شفاء قام به السيد يوم السبت. وقضيةُ حِفظ السبت لعبت دورًا هاما جدا في حياة السيد. فمؤامرة اليهود لقتله ابتدأت عندما شفى يسوع الرجُل ذا اليد اليابسة يوم السبت (إنجيل متى 12: 10-13).",
+      "date": "رعيتي — المطران جورج خضر"
+    },
+    {
+      "src": "nouwen",
+      "title": "A Heart that Gives",
+      "body": "Do you know the incarnate God? In our world of loneliness and despair, there is an enormous need for men and women who know the heart of God, a heart that forgives, that cares, that reaches out and wants to heal. In that heart there is no suspicion, no vindictiveness, no resentment, and not a tinge of hatred. It is a heart that wants only to give love and receive love in response. It is a heart that suffers immensely because it sees the magnitude of human pain and the great resistance to trusting the heart of God who wants to offer consolation and hope.",
+      "date": "December 2, 2026"
+    },
+    {
+      "src": "raiati",
+      "title": "[هل القداس طويل؟",
+      "body": "كثيرا ما نسمع هذا السؤال في أوساطنا: لماذا لا تقصّرون القداس الذي يطول ثلاث ساعات؟ الحقيقة ان القداس يبدأ من إعلان الكاهن: مباركة مملكة الآب والابن والروح القدس، وانه في إداء صحيح، لا يدوم أكثر من ساعة بما فيه العظة، وقد يمتد بضع دقائق لو كثرت المناولات. فإذا جاء الترتيل بلا إطالة مستهجنة بالتأدية المألوفة عندنا لا تستغرق الخدمة أكثر من ذلك. ولو حضر المؤمن صلاة السَحَر من أوّلها يكون رقم ثلاث ساعات أيضًا مبالغًا فيه.",
+      "date": "رعيتي — المطران جورج خضر"
+    },
+    {
+      "src": "nouwen",
       "title": "The First Love",
       "body": "Unconditional and unlimited love is what the evangelist John calls God’s first love. “Let us love,” he says, “because God loved us first.” (1 John 4:18). The love that often leaves us doubtful, frustrated, angry, and resentful is the second love, that is to say, the affirmation, affection, sympathy, encouragement, and support that we receive from our parents, teachers, spouses, and friends. We all know how limited, broken, and very fragile that love is. Behind the many expressions of this second love there is always the chance of rejection, withdrawal, punishment, blackmail, violence, and even hatred…. The radical good news is that the second love is only a broken reflection of the first love and that the first love is offered to us by a God in whom there are no shadows. Jesus’ heart is the incarnation of the shadow-free first love of God.",
       "date": "December 1, 2026"
     },
     {
       "src": "raiati",
-      "title": "[اللبّ والقشور",
-      "body": "إنجيل اليوم يُحدّثنا عن شفاء قام به السيد يوم السبت. وقضيةُ حِفظ السبت لعبت دورًا هاما جدا في حياة السيد. فمؤامرة اليهود لقتله ابتدأت عندما شفى يسوع الرجُل ذا اليد اليابسة يوم السبت (إنجيل متى 12: 10-13).",
+      "title": "[إن أردت أنْ تكون كاملاً",
+      "body": "لا شك ان هذا الإنجيل صعب جدا. السيد يقول عن الأغنياء ان دخولهم إلى ملكوت السموات عسير، بل انه يعسره إلى حد انه يقول: “ان دخول الجمل ثقب الابرة لأسهل من دخول غني ملكوت الله”.",
       "date": "رعيتي — المطران جورج خضر"
     },
     {
@@ -49,8 +73,8 @@
     },
     {
       "src": "raiati",
-      "title": "[هل القداس طويل؟",
-      "body": "كثيرا ما نسمع هذا السؤال في أوساطنا: لماذا لا تقصّرون القداس الذي يطول ثلاث ساعات؟ الحقيقة ان القداس يبدأ من إعلان الكاهن: مباركة مملكة الآب والابن والروح القدس، وانه في إداء صحيح، لا يدوم أكثر من ساعة بما فيه العظة، وقد يمتد بضع دقائق لو كثرت المناولات. فإذا جاء الترتيل بلا إطالة مستهجنة بالتأدية المألوفة عندنا لا تستغرق الخدمة أكثر من ذلك. ولو حضر المؤمن صلاة السَحَر من أوّلها يكون رقم ثلاث ساعات أيضًا مبالغًا فيه.",
+      "title": "[صوم الميلاد",
+      "body": "منذ ثمانية قرون تبنّى الكرسي الأنطاكي صوم الميلاد الذي بدأناه منذ يومين في ١٥ تشرين الثاني. وروحه كروح الصوم الأربعينين، أعني رياضة النفس وتجميلها لاستقبال المسيح، فمن أساسات الصيام أن نوفّر ثمن طعام ونعطيه للمساكين.",
       "date": "رعيتي — المطران جورج خضر"
     },
     {
@@ -61,8 +85,8 @@
     },
     {
       "src": "raiati",
-      "title": "[إن أردت أنْ تكون كاملاً",
-      "body": "لا شك ان هذا الإنجيل صعب جدا. السيد يقول عن الأغنياء ان دخولهم إلى ملكوت السموات عسير، بل انه يعسره إلى حد انه يقول: “ان دخول الجمل ثقب الابرة لأسهل من دخول غني ملكوت الله”.",
+      "title": "[البيت الرعية",
+      "body": "كل منا دعاه الله أن يكون راعيا لمن هم حوله، الأقربين اليه بالمسكن والعمل. ومسؤوليتنا تأتي من هذه المحبة الصادرة من القلب والشافية لمن لامسته فاستدفأ بها. والمحبة أوّلا انتباه ثم خدمة فاستمرار خدمة ليظهر صدقها ونحسّ من خلالها أن الرب ذاته يفتقدنا بها من خلال الوجوه التي تحنو علينا.",
       "date": "رعيتي — المطران جورج خضر"
     },
     {
@@ -70,30 +94,6 @@
       "title": "Announcing God’s Love",
       "body": "I thought my vocation was simply to serve the poor, but I learned that my deeper vocation is to announce God’s love for all people. I also became aware that my final destination is not a place; it is God’s eternal embrace. With that clarity, I can be with anyone at any place and enjoy the goodness, beauty, and love I see while remaining at home with my God, who sent me into the world to speak and act in Jesus’ name.",
       "date": "November 28, 2026"
-    },
-    {
-      "src": "raiati",
-      "title": "[صوم الميلاد",
-      "body": "منذ ثمانية قرون تبنّى الكرسي الأنطاكي صوم الميلاد الذي بدأناه منذ يومين في ١٥ تشرين الثاني. وروحه كروح الصوم الأربعينين، أعني رياضة النفس وتجميلها لاستقبال المسيح، فمن أساسات الصيام أن نوفّر ثمن طعام ونعطيه للمساكين.",
-      "date": "رعيتي — المطران جورج خضر"
-    },
-    {
-      "src": "nouwen",
-      "title": "Dwelling in the Presence",
-      "body": "If there is any focus that the Christian leader of the future will need, it is the discipline of dwelling in the presence of the One who keeps asking us, “Do you love me? Do you love me? Do you love me?” It is the discipline of contemplative prayer. Through contemplative prayer we can keep ourselves from being pulled from one urgent issue to another and from becoming strangers to our own and God’s heart.",
-      "date": "November 27, 2026"
-    },
-    {
-      "src": "raiati",
-      "title": "[البيت الرعية",
-      "body": "كل منا دعاه الله أن يكون راعيا لمن هم حوله، الأقربين اليه بالمسكن والعمل. ومسؤوليتنا تأتي من هذه المحبة الصادرة من القلب والشافية لمن لامسته فاستدفأ بها. والمحبة أوّلا انتباه ثم خدمة فاستمرار خدمة ليظهر صدقها ونحسّ من خلالها أن الرب ذاته يفتقدنا بها من خلال الوجوه التي تحنو علينا.",
-      "date": "رعيتي — المطران جورج خضر"
-    },
-    {
-      "src": "nouwen",
-      "title": "Opening a Whole New World",
-      "body": "I want to leave you that very deep word that Jesus says about death: “It is for your good that I’m going, because unless I go I cannot send you my Spirit.” That word has to be rediscovered. Jesus, who died in his early thirties and who spoke about his death from the very beginning of his proclamation, is saying that his death is not the end but the beginning. It is not something to be afraid of, but something that opens a whole new world. Death is the place that allows him to send his love, his Spirit, his deepest self. And somehow, preparing ourselves for our death, helping others prepare themselves for theirs, means that we realize that our spirits and theirs will touch generations yet to come. Yes, we have to die with Christ, but we will be raised with Christ so as to send the Spirit of Christ.",
-      "date": "November 26, 2026"
     },
     {
       "src": "raiati",
